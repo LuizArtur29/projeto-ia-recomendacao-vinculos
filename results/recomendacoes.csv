@@ -1,0 +1,181 @@
+id_paciente,paciente,necessidade_principal,posicao,id_profissional,profissional,especialidade,score_regra,probabilidade_ml,justificativa
+1,Ana Clara,motricidade,1,8,Diego Martins,Fisioterapia,75,0.94,boa compatibilidade geral; carga disponível; experiência relevante
+1,Ana Clara,motricidade,2,2,Roberto Lima,Fisioterapia,74,0.887,boa compatibilidade geral; turno compatível; carga disponível
+1,Ana Clara,motricidade,3,5,Renata Nunes,Terapia Ocupacional,66,0.374,boa compatibilidade geral; carga disponível
+2,Joao Miguel,motricidade,1,2,Roberto Lima,Fisioterapia,74,0.906,boa compatibilidade geral; turno compatível; carga disponível
+2,Joao Miguel,motricidade,2,8,Diego Martins,Fisioterapia,75,0.838,boa compatibilidade geral; carga disponível; experiência relevante
+2,Joao Miguel,motricidade,3,4,Patricia Rocha,Pedagogia,52,0.319,turno compatível; carga disponível; experiência relevante
+3,Maria Eduarda,sensorial,1,7,Fernanda Souza,Fonoaudiologia,83,0.861,boa compatibilidade geral; turno compatível; carga disponível
+3,Maria Eduarda,sensorial,2,1,Mariana Alves,Fonoaudiologia,75,0.826,boa compatibilidade geral; carga disponível; experiência relevante
+3,Maria Eduarda,sensorial,3,5,Renata Nunes,Terapia Ocupacional,66,0.467,boa compatibilidade geral; carga disponível
+4,Pedro Henrique,fala,1,1,Mariana Alves,Fonoaudiologia,90,0.962,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+4,Pedro Henrique,fala,2,15,Carolina Dias,Fonoaudiologia,76,0.624,boa compatibilidade geral; turno compatível; carga disponível
+4,Pedro Henrique,fala,3,7,Fernanda Souza,Fonoaudiologia,68,0.248,boa compatibilidade geral; carga disponível
+5,Laura Beatriz,nutricional,1,10,Bruna Carvalho,Nutricao,63,0.913,boa compatibilidade geral; turno compatível; experiência relevante
+5,Laura Beatriz,nutricional,2,4,Patricia Rocha,Pedagogia,52,0.843,turno compatível; carga disponível; experiência relevante
+5,Laura Beatriz,nutricional,3,11,Paulo Henrique,Pedagogia,50,0.41,turno compatível; carga disponível; experiência relevante
+6,Arthur Gabriel,sensorial,1,1,Mariana Alves,Fonoaudiologia,90,0.943,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+6,Arthur Gabriel,sensorial,2,5,Renata Nunes,Terapia Ocupacional,81,0.901,boa compatibilidade geral; turno compatível; carga disponível
+6,Arthur Gabriel,sensorial,3,12,Aline Barbosa,Terapia Ocupacional,77,0.648,boa compatibilidade geral; turno compatível; carga disponível
+7,Helena Sofia,motricidade,1,8,Diego Martins,Fisioterapia,90,0.95,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+7,Helena Sofia,motricidade,2,5,Renata Nunes,Terapia Ocupacional,81,0.872,boa compatibilidade geral; turno compatível; carga disponível
+7,Helena Sofia,motricidade,3,12,Aline Barbosa,Terapia Ocupacional,77,0.806,boa compatibilidade geral; turno compatível; carga disponível
+8,Lucas Rafael,nutricional,1,4,Patricia Rocha,Pedagogia,52,0.816,turno compatível; carga disponível; experiência relevante
+8,Lucas Rafael,nutricional,2,10,Bruna Carvalho,Nutricao,63,0.814,boa compatibilidade geral; turno compatível; experiência relevante
+8,Lucas Rafael,nutricional,3,11,Paulo Henrique,Pedagogia,50,0.483,turno compatível; carga disponível; experiência relevante
+9,Isabela Vitoria,autonomia_vida_diaria,1,12,Aline Barbosa,Terapia Ocupacional,72,0.918,boa compatibilidade geral; carga disponível
+9,Isabela Vitoria,autonomia_vida_diaria,2,9,Camila Ferreira,Psicologia,58,0.865,turno compatível; carga disponível
+9,Isabela Vitoria,autonomia_vida_diaria,3,5,Renata Nunes,Terapia Ocupacional,51,0.225,carga disponível
+10,Davi Lucas,motricidade,1,8,Diego Martins,Fisioterapia,75,0.937,boa compatibilidade geral; carga disponível; experiência relevante
+10,Davi Lucas,motricidade,2,2,Roberto Lima,Fisioterapia,74,0.838,boa compatibilidade geral; turno compatível; carga disponível
+10,Davi Lucas,motricidade,3,5,Renata Nunes,Terapia Ocupacional,66,0.371,boa compatibilidade geral; carga disponível
+11,Manuela Alice,motricidade,1,8,Diego Martins,Fisioterapia,75,0.937,boa compatibilidade geral; carga disponível; experiência relevante
+11,Manuela Alice,motricidade,2,2,Roberto Lima,Fisioterapia,74,0.783,boa compatibilidade geral; turno compatível; carga disponível
+11,Manuela Alice,motricidade,3,5,Renata Nunes,Terapia Ocupacional,66,0.437,boa compatibilidade geral; carga disponível
+12,Miguel Angelo,social,1,14,Marcelo Duarte,Psicologia,75,0.888,boa compatibilidade geral; carga disponível; experiência relevante
+12,Miguel Angelo,social,2,9,Camila Ferreira,Psicologia,83,0.76,boa compatibilidade geral; turno compatível; carga disponível
+12,Miguel Angelo,social,3,6,Carlos Araujo,Servico Social,71,0.386,boa compatibilidade geral; carga disponível; experiência relevante
+13,Julia Helena,aprendizagem,1,4,Patricia Rocha,Pedagogia,87,0.884,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+13,Julia Helena,aprendizagem,2,11,Paulo Henrique,Pedagogia,85,0.87,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+13,Julia Helena,aprendizagem,3,9,Camila Ferreira,Psicologia,83,0.701,boa compatibilidade geral; turno compatível; carga disponível
+14,Bernardo Luiz,social,1,9,Camila Ferreira,Psicologia,93,0.901,boa compatibilidade geral; turno compatível; carga disponível
+14,Bernardo Luiz,social,2,6,Carlos Araujo,Servico Social,81,0.765,boa compatibilidade geral; carga disponível; experiência relevante
+14,Bernardo Luiz,social,3,14,Marcelo Duarte,Psicologia,60,0.386,boa compatibilidade geral; carga disponível; experiência relevante
+15,Livia Maria,social,1,14,Marcelo Duarte,Psicologia,90,0.957,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+15,Livia Maria,social,2,6,Carlos Araujo,Servico Social,86,0.928,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+15,Livia Maria,social,3,9,Camila Ferreira,Psicologia,68,0.333,boa compatibilidade geral; carga disponível
+16,Heitor Samuel,nutricional,1,10,Bruna Carvalho,Nutricao,63,0.897,boa compatibilidade geral; turno compatível; experiência relevante
+16,Heitor Samuel,nutricional,2,4,Patricia Rocha,Pedagogia,52,0.585,turno compatível; carga disponível; experiência relevante
+16,Heitor Samuel,nutricional,3,11,Paulo Henrique,Pedagogia,50,0.447,turno compatível; carga disponível; experiência relevante
+17,Sophia Valentina,comportamental,1,14,Marcelo Duarte,Psicologia,90,0.928,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+17,Sophia Valentina,comportamental,2,4,Patricia Rocha,Pedagogia,72,0.768,boa compatibilidade geral; carga disponível; experiência relevante
+17,Sophia Valentina,comportamental,3,9,Camila Ferreira,Psicologia,68,0.422,boa compatibilidade geral; carga disponível
+18,Gustavo Henrique,sensorial,1,1,Mariana Alves,Fonoaudiologia,85,0.937,boa compatibilidade geral; carga disponível; experiência relevante
+18,Gustavo Henrique,sensorial,2,7,Fernanda Souza,Fonoaudiologia,93,0.875,boa compatibilidade geral; turno compatível; carga disponível
+18,Gustavo Henrique,sensorial,3,12,Aline Barbosa,Terapia Ocupacional,72,0.684,boa compatibilidade geral; carga disponível
+19,Cecilia Raquel,nutricional,1,10,Bruna Carvalho,Nutricao,63,0.911,boa compatibilidade geral; turno compatível; experiência relevante
+19,Cecilia Raquel,nutricional,2,4,Patricia Rocha,Pedagogia,52,0.875,turno compatível; carga disponível; experiência relevante
+19,Cecilia Raquel,nutricional,3,11,Paulo Henrique,Pedagogia,50,0.421,turno compatível; carga disponível; experiência relevante
+20,Rafael Augusto,comportamental,1,4,Patricia Rocha,Pedagogia,72,0.923,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+20,Rafael Augusto,comportamental,2,9,Camila Ferreira,Psicologia,93,0.892,boa compatibilidade geral; turno compatível; carga disponível
+20,Rafael Augusto,comportamental,3,11,Paulo Henrique,Pedagogia,70,0.389,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+21,Clara Eloisa,sensorial,1,1,Mariana Alves,Fonoaudiologia,90,0.948,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+21,Clara Eloisa,sensorial,2,5,Renata Nunes,Terapia Ocupacional,81,0.899,boa compatibilidade geral; turno compatível; carga disponível
+21,Clara Eloisa,sensorial,3,12,Aline Barbosa,Terapia Ocupacional,77,0.672,boa compatibilidade geral; turno compatível; carga disponível
+22,Enzo Gabriel,fala,1,1,Mariana Alves,Fonoaudiologia,90,0.96,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+22,Enzo Gabriel,fala,2,15,Carolina Dias,Fonoaudiologia,76,0.655,boa compatibilidade geral; turno compatível; carga disponível
+22,Enzo Gabriel,fala,3,7,Fernanda Souza,Fonoaudiologia,68,0.244,boa compatibilidade geral; carga disponível
+23,Mariana Luiza,social,1,14,Marcelo Duarte,Psicologia,90,0.958,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+23,Mariana Luiza,social,2,6,Carlos Araujo,Servico Social,86,0.93,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+23,Mariana Luiza,social,3,9,Camila Ferreira,Psicologia,68,0.397,boa compatibilidade geral; carga disponível
+24,Felipe Eduardo,autonomia_vida_diaria,1,12,Aline Barbosa,Terapia Ocupacional,72,0.917,boa compatibilidade geral; carga disponível
+24,Felipe Eduardo,autonomia_vida_diaria,2,9,Camila Ferreira,Psicologia,58,0.869,turno compatível; carga disponível
+24,Felipe Eduardo,autonomia_vida_diaria,3,5,Renata Nunes,Terapia Ocupacional,51,0.205,carga disponível
+25,Yasmin Gabriela,autonomia_vida_diaria,1,12,Aline Barbosa,Terapia Ocupacional,72,0.875,boa compatibilidade geral; carga disponível
+25,Yasmin Gabriela,autonomia_vida_diaria,2,9,Camila Ferreira,Psicologia,58,0.856,turno compatível; carga disponível
+25,Yasmin Gabriela,autonomia_vida_diaria,3,5,Renata Nunes,Terapia Ocupacional,51,0.236,carga disponível
+26,Theo Benjamin,social,1,9,Camila Ferreira,Psicologia,93,0.838,boa compatibilidade geral; turno compatível; carga disponível
+26,Theo Benjamin,social,2,6,Carlos Araujo,Servico Social,81,0.628,boa compatibilidade geral; carga disponível; experiência relevante
+26,Theo Benjamin,social,3,14,Marcelo Duarte,Psicologia,60,0.422,boa compatibilidade geral; carga disponível; experiência relevante
+27,Lorena Cristina,social,1,14,Marcelo Duarte,Psicologia,90,0.958,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+27,Lorena Cristina,social,2,6,Carlos Araujo,Servico Social,86,0.93,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+27,Lorena Cristina,social,3,9,Camila Ferreira,Psicologia,68,0.336,boa compatibilidade geral; carga disponível
+28,Matheus Vinicius,fala,1,1,Mariana Alves,Fonoaudiologia,75,0.948,boa compatibilidade geral; carga disponível; experiência relevante
+28,Matheus Vinicius,fala,2,7,Fernanda Souza,Fonoaudiologia,83,0.811,boa compatibilidade geral; turno compatível; carga disponível
+28,Matheus Vinicius,fala,3,4,Patricia Rocha,Pedagogia,52,0.38,turno compatível; carga disponível; experiência relevante
+29,Bianca Eloah,nutricional,1,9,Camila Ferreira,Psicologia,58,0.65,turno compatível; carga disponível
+29,Bianca Eloah,nutricional,2,11,Paulo Henrique,Pedagogia,35,0.183,turno compatível; carga disponível; experiência relevante
+29,Bianca Eloah,nutricional,3,10,Bruna Carvalho,Nutricao,38,0.181,turno compatível; experiência relevante
+30,Caio Antonio,nutricional,1,1,Mariana Alves,Fonoaudiologia,50,0.884,turno compatível; carga disponível; experiência relevante
+30,Caio Antonio,nutricional,2,8,Diego Martins,Fisioterapia,50,0.567,turno compatível; carga disponível; experiência relevante
+30,Caio Antonio,nutricional,3,12,Aline Barbosa,Terapia Ocupacional,52,0.452,turno compatível; carga disponível
+31,Emanuelly Sara,aprendizagem,1,14,Marcelo Duarte,Psicologia,75,0.918,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+31,Emanuelly Sara,aprendizagem,2,9,Camila Ferreira,Psicologia,78,0.898,boa compatibilidade geral; carga disponível
+31,Emanuelly Sara,aprendizagem,3,4,Patricia Rocha,Pedagogia,57,0.386,carga disponível; experiência relevante
+32,Gabriel Dantas,nutricional,1,5,Renata Nunes,Terapia Ocupacional,46,0.754,turno compatível; carga disponível
+32,Gabriel Dantas,nutricional,2,14,Marcelo Duarte,Psicologia,55,0.736,turno compatível; carga disponível; experiência relevante
+32,Gabriel Dantas,nutricional,3,10,Bruna Carvalho,Nutricao,48,0.527,experiência relevante
+33,Valentina Isis,aprendizagem,1,4,Patricia Rocha,Pedagogia,87,0.931,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+33,Valentina Isis,aprendizagem,2,11,Paulo Henrique,Pedagogia,85,0.873,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+33,Valentina Isis,aprendizagem,3,9,Camila Ferreira,Psicologia,83,0.675,boa compatibilidade geral; turno compatível; carga disponível
+34,Nicolas Andre,motricidade,1,8,Diego Martins,Fisioterapia,85,0.946,boa compatibilidade geral; carga disponível; experiência relevante
+34,Nicolas Andre,motricidade,2,12,Aline Barbosa,Terapia Ocupacional,72,0.867,boa compatibilidade geral; carga disponível
+34,Nicolas Andre,motricidade,3,9,Camila Ferreira,Psicologia,58,0.487,turno compatível; carga disponível
+35,Leticia Fernanda,aprendizagem,1,4,Patricia Rocha,Pedagogia,87,0.926,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+35,Leticia Fernanda,aprendizagem,2,11,Paulo Henrique,Pedagogia,85,0.727,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+35,Leticia Fernanda,aprendizagem,3,9,Camila Ferreira,Psicologia,83,0.681,boa compatibilidade geral; turno compatível; carga disponível
+36,Samuel Otavio,nutricional,1,10,Bruna Carvalho,Nutricao,63,0.901,boa compatibilidade geral; turno compatível; experiência relevante
+36,Samuel Otavio,nutricional,2,4,Patricia Rocha,Pedagogia,52,0.828,turno compatível; carga disponível; experiência relevante
+36,Samuel Otavio,nutricional,3,11,Paulo Henrique,Pedagogia,50,0.434,turno compatível; carga disponível; experiência relevante
+37,Alice Manu,motricidade,1,8,Diego Martins,Fisioterapia,90,0.955,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+37,Alice Manu,motricidade,2,12,Aline Barbosa,Terapia Ocupacional,77,0.871,boa compatibilidade geral; turno compatível; carga disponível
+37,Alice Manu,motricidade,3,5,Renata Nunes,Terapia Ocupacional,81,0.845,boa compatibilidade geral; turno compatível; carga disponível
+38,Leonardo Caue,fala,1,1,Mariana Alves,Fonoaudiologia,75,0.962,boa compatibilidade geral; carga disponível; experiência relevante
+38,Leonardo Caue,fala,2,7,Fernanda Souza,Fonoaudiologia,83,0.908,boa compatibilidade geral; turno compatível; carga disponível
+38,Leonardo Caue,fala,3,4,Patricia Rocha,Pedagogia,52,0.343,turno compatível; carga disponível; experiência relevante
+39,Rebeca Mirella,social,1,6,Carlos Araujo,Servico Social,81,0.917,boa compatibilidade geral; carga disponível; experiência relevante
+39,Rebeca Mirella,social,2,9,Camila Ferreira,Psicologia,93,0.834,boa compatibilidade geral; turno compatível; carga disponível
+39,Rebeca Mirella,social,3,14,Marcelo Duarte,Psicologia,60,0.462,boa compatibilidade geral; carga disponível; experiência relevante
+40,Henrique Bento,nutricional,1,14,Marcelo Duarte,Psicologia,55,0.88,turno compatível; carga disponível; experiência relevante
+40,Henrique Bento,nutricional,2,10,Bruna Carvalho,Nutricao,48,0.837,experiência relevante
+40,Henrique Bento,nutricional,3,5,Renata Nunes,Terapia Ocupacional,46,0.437,turno compatível; carga disponível
+41,Sofia Yasmin,motricidade,1,8,Diego Martins,Fisioterapia,75,0.941,boa compatibilidade geral; carga disponível; experiência relevante
+41,Sofia Yasmin,motricidade,2,2,Roberto Lima,Fisioterapia,74,0.907,boa compatibilidade geral; turno compatível; carga disponível
+41,Sofia Yasmin,motricidade,3,5,Renata Nunes,Terapia Ocupacional,66,0.381,boa compatibilidade geral; carga disponível
+42,Murilo Levi,fala,1,7,Fernanda Souza,Fonoaudiologia,93,0.91,boa compatibilidade geral; turno compatível; carga disponível
+42,Murilo Levi,fala,2,1,Mariana Alves,Fonoaudiologia,85,0.795,boa compatibilidade geral; carga disponível; experiência relevante
+42,Murilo Levi,fala,3,9,Camila Ferreira,Psicologia,58,0.508,turno compatível; carga disponível
+43,Lara Vitoria,nutricional,1,10,Bruna Carvalho,Nutricao,63,0.828,boa compatibilidade geral; turno compatível; experiência relevante
+43,Lara Vitoria,nutricional,2,11,Paulo Henrique,Pedagogia,50,0.73,turno compatível; carga disponível; experiência relevante
+43,Lara Vitoria,nutricional,3,4,Patricia Rocha,Pedagogia,52,0.672,turno compatível; carga disponível; experiência relevante
+44,Daniel Tomas,sensorial,1,1,Mariana Alves,Fonoaudiologia,90,0.955,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+44,Daniel Tomas,sensorial,2,5,Renata Nunes,Terapia Ocupacional,81,0.874,boa compatibilidade geral; turno compatível; carga disponível
+44,Daniel Tomas,sensorial,3,12,Aline Barbosa,Terapia Ocupacional,77,0.861,boa compatibilidade geral; turno compatível; carga disponível
+45,Melissa Agatha,sensorial,1,1,Mariana Alves,Fonoaudiologia,90,0.953,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+45,Melissa Agatha,sensorial,2,5,Renata Nunes,Terapia Ocupacional,81,0.876,boa compatibilidade geral; turno compatível; carga disponível
+45,Melissa Agatha,sensorial,3,12,Aline Barbosa,Terapia Ocupacional,77,0.664,boa compatibilidade geral; turno compatível; carga disponível
+46,Benicio Jose,aprendizagem,1,4,Patricia Rocha,Pedagogia,87,0.939,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+46,Benicio Jose,aprendizagem,2,11,Paulo Henrique,Pedagogia,85,0.871,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+46,Benicio Jose,aprendizagem,3,9,Camila Ferreira,Psicologia,83,0.57,boa compatibilidade geral; turno compatível; carga disponível
+47,Maitê Helena,social,1,14,Marcelo Duarte,Psicologia,75,0.897,boa compatibilidade geral; carga disponível; experiência relevante
+47,Maitê Helena,social,2,9,Camila Ferreira,Psicologia,83,0.885,boa compatibilidade geral; turno compatível; carga disponível
+47,Maitê Helena,social,3,6,Carlos Araujo,Servico Social,71,0.486,boa compatibilidade geral; carga disponível; experiência relevante
+48,Vicente Paulo,motricidade,1,8,Diego Martins,Fisioterapia,85,0.942,boa compatibilidade geral; carga disponível; experiência relevante
+48,Vicente Paulo,motricidade,2,12,Aline Barbosa,Terapia Ocupacional,72,0.754,boa compatibilidade geral; carga disponível
+48,Vicente Paulo,motricidade,3,9,Camila Ferreira,Psicologia,58,0.522,turno compatível; carga disponível
+49,Nicole Amanda,aprendizagem,1,4,Patricia Rocha,Pedagogia,87,0.917,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+49,Nicole Amanda,aprendizagem,2,9,Camila Ferreira,Psicologia,83,0.677,boa compatibilidade geral; turno compatível; carga disponível
+49,Nicole Amanda,aprendizagem,3,11,Paulo Henrique,Pedagogia,85,0.626,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+50,Otavio Enrico,fala,1,1,Mariana Alves,Fonoaudiologia,90,0.936,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+50,Otavio Enrico,fala,2,15,Carolina Dias,Fonoaudiologia,76,0.822,boa compatibilidade geral; turno compatível; carga disponível
+50,Otavio Enrico,fala,3,7,Fernanda Souza,Fonoaudiologia,68,0.268,boa compatibilidade geral; carga disponível
+51,Camila Yasmin,aprendizagem,1,4,Patricia Rocha,Pedagogia,72,0.949,boa compatibilidade geral; carga disponível; experiência relevante
+51,Camila Yasmin,aprendizagem,2,14,Marcelo Duarte,Psicologia,90,0.934,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+51,Camila Yasmin,aprendizagem,3,9,Camila Ferreira,Psicologia,68,0.452,boa compatibilidade geral; carga disponível
+52,Raul Vinicius,comportamental,1,4,Patricia Rocha,Pedagogia,72,0.92,boa compatibilidade geral; carga disponível; experiência relevante
+52,Raul Vinicius,comportamental,2,14,Marcelo Duarte,Psicologia,90,0.858,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+52,Raul Vinicius,comportamental,3,9,Camila Ferreira,Psicologia,68,0.338,boa compatibilidade geral; carga disponível
+53,Antonella Cecilia,fala,1,1,Mariana Alves,Fonoaudiologia,75,0.948,boa compatibilidade geral; carga disponível; experiência relevante
+53,Antonella Cecilia,fala,2,7,Fernanda Souza,Fonoaudiologia,83,0.908,boa compatibilidade geral; turno compatível; carga disponível
+53,Antonella Cecilia,fala,3,4,Patricia Rocha,Pedagogia,52,0.373,turno compatível; carga disponível; experiência relevante
+54,Igor Mateus,aprendizagem,1,4,Patricia Rocha,Pedagogia,87,0.905,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+54,Igor Mateus,aprendizagem,2,11,Paulo Henrique,Pedagogia,85,0.846,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+54,Igor Mateus,aprendizagem,3,9,Camila Ferreira,Psicologia,83,0.816,boa compatibilidade geral; turno compatível; carga disponível
+55,Beatriz Nicole,social,1,14,Marcelo Duarte,Psicologia,90,0.939,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+55,Beatriz Nicole,social,2,6,Carlos Araujo,Servico Social,86,0.704,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+55,Beatriz Nicole,social,3,9,Camila Ferreira,Psicologia,68,0.342,boa compatibilidade geral; carga disponível
+56,Ian Augusto,fala,1,1,Mariana Alves,Fonoaudiologia,75,0.943,boa compatibilidade geral; carga disponível; experiência relevante
+56,Ian Augusto,fala,2,7,Fernanda Souza,Fonoaudiologia,83,0.893,boa compatibilidade geral; turno compatível; carga disponível
+56,Ian Augusto,fala,3,4,Patricia Rocha,Pedagogia,52,0.337,turno compatível; carga disponível; experiência relevante
+57,Heloisa Lara,autonomia_vida_diaria,1,5,Renata Nunes,Terapia Ocupacional,66,0.811,boa compatibilidade geral; carga disponível
+57,Heloisa Lara,autonomia_vida_diaria,2,12,Aline Barbosa,Terapia Ocupacional,62,0.642,boa compatibilidade geral; carga disponível
+57,Heloisa Lara,autonomia_vida_diaria,3,4,Patricia Rocha,Pedagogia,52,0.281,turno compatível; carga disponível; experiência relevante
+58,Bryan Miguel,autonomia_vida_diaria,1,12,Aline Barbosa,Terapia Ocupacional,62,0.835,boa compatibilidade geral; carga disponível
+58,Bryan Miguel,autonomia_vida_diaria,2,5,Renata Nunes,Terapia Ocupacional,66,0.75,boa compatibilidade geral; carga disponível
+58,Bryan Miguel,autonomia_vida_diaria,3,4,Patricia Rocha,Pedagogia,52,0.392,turno compatível; carga disponível; experiência relevante
+59,Luiza Isabel,autonomia_vida_diaria,1,5,Renata Nunes,Terapia Ocupacional,66,0.807,boa compatibilidade geral; carga disponível
+59,Luiza Isabel,autonomia_vida_diaria,2,12,Aline Barbosa,Terapia Ocupacional,62,0.788,boa compatibilidade geral; carga disponível
+59,Luiza Isabel,autonomia_vida_diaria,3,4,Patricia Rocha,Pedagogia,52,0.397,turno compatível; carga disponível; experiência relevante
+60,Pietro Lucas,sensorial,1,1,Mariana Alves,Fonoaudiologia,100,0.955,boa compatibilidade geral; turno compatível; carga disponível; experiência relevante
+60,Pietro Lucas,sensorial,2,12,Aline Barbosa,Terapia Ocupacional,87,0.867,boa compatibilidade geral; turno compatível; carga disponível
+60,Pietro Lucas,sensorial,3,7,Fernanda Souza,Fonoaudiologia,78,0.523,boa compatibilidade geral; carga disponível

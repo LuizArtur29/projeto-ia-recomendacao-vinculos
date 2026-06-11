@@ -1,0 +1,16 @@
+id_profissional,nome_ficticio,especialidade,anos_experiencia,turno_disponivel,carga_atual,max_atendimentos,aceita_alta_complexidade
+1,Mariana Alves,Fonoaudiologia,12,tarde,4,14,1
+2,Roberto Lima,Fisioterapia,1,manha,10,16,0
+3,Juliana Costa,Psicologia,1,tarde,10,12,1
+4,Patricia Rocha,Pedagogia,7,manha,4,18,0
+5,Renata Nunes,Terapia Ocupacional,1,tarde,7,14,0
+6,Carlos Araujo,Servico Social,6,tarde,3,13,1
+7,Fernanda Souza,Fonoaudiologia,3,manha,5,12,1
+8,Diego Martins,Fisioterapia,12,tarde,3,10,1
+9,Camila Ferreira,Psicologia,3,manha,6,13,1
+10,Bruna Carvalho,Nutricao,8,manha,8,10,0
+11,Paulo Henrique,Pedagogia,5,manha,7,17,0
+12,Aline Barbosa,Terapia Ocupacional,4,tarde,7,10,1
+13,Tatiane Moura,Servico Social,5,tarde,3,14,1
+14,Marcelo Duarte,Psicologia,11,tarde,8,18,0
+15,Carolina Dias,Fonoaudiologia,3,tarde,6,11,0
